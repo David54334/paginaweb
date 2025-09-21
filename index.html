@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi portafolio wed-usando bootstrap</title>
+    <!--<link rel= "stylesheet"href="styles.css">-->
+    <link rel="stylesheet" href="bootstrap.css">
+    <style>
+        /* estilos para el modo oscuro*/
+        .dark-mode{
+            background-color:black !important;/*fuerza a que se cambie el color*/
+            color: white;
+        }
+        .dark-mode .card{
+            background-color: black;
+            color: white;
+        }
+        .dark-mode .card-title
+        .dark-mode h2,
+        .dark-mode h5{
+            color: gold !important;
+        }
+    </style>
+</head>
+<body id="body">
+    <header class="bg-primary text-white text-center py-5">
+        <h1 id="main-title">BIENVENIDO A MI PORTAFOLIO WED </h1>
+        <p> un espacio para mostrar mis proyectos y habilidades</p>
+        <button class="btn btn-success me-2" onclick='cambiarColor()'>cambiar color</button>
+        <button class="btn btn-success me-2" onclick='cambiarTexto()'>cambiar texto</button>
+        <button class="btn btn-success me-2" onclick='cambiarTema()'>modo oscuro</button>
+    </header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class= "navbar-brand" href="index.html">PORTAFOLIO</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"></button>
+                <span class="narbar-toggle-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a href="#inicio" class="nav-link">INICIO</a></li>
+                    <li class="nav-item"><a href="#proyectos" class="nav-link">PROYECTOS</a></li>
+                    <li class="nav-item"><a href="#contacto" class="nav-link">CONTACTO</a></li>
+                </ul>
+
+        </div>
+        </div>
+    </nav>
+    <main class="container my-5">
+        <section id="inicio" class="mb-5">
+            <div id class="text-center mb-4">
+                <img src="imagenes/messi_goat.webp" alt="foto de messi el goat ">
+                <p class="h5">hola soy un apasionado por el desarrollo web</p>
+
+            </div>
+            <p class="text-center">este es mi espacio personal, donde comparto mi viaje en el desarrollo frontend. Explora mis trabajos y no dudes en contactarme</p>
+            
+        </section>
+        <section id = "proyectos" class="mb-5">
+            <h2 class="text-center mb-4 text-primary">MIS PROYECTOS</h2>
+            <div class="row">
+                <div class="col-md-6 col-lg mb-4">
+                    
+                </div>
+
+                <div class="col-md-6 col-lg mb-4">
+                    <div class="card shadow-sm h-100">
+                        <img src="imagenes/landingpage.webp" alt="captura de pantalla"class="card-img-top"/>
+                        <div class="card-body">
+                            <h5 class="card-title">Proyecto 2: Leanding page</h5>
+                            <p>Una pagina de aterrizaje responsive para un producto ficticio. desarrollada con html5 y css3 </p>
+                            <a href="project.html?id=clon-blog" class=" btn btn-primary">Ver proyectos</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-md-6 col-lg mb-4">
+                    <div class="card shadow-sm h-100">
+                        <img src="imagenes/landingpage.webp" alt="captura de pantalla"class="card-img-top"/>
+                        <div class="card-body">
+                            <h5 class="card-title">Proyecto 3: Leanding page</h5>
+                            <p>Una pagina de aterrizaje responsive para un producto ficticio. desarrollada con html5 y css3 </p>
+                            <a href="project.html?id=tienda-online" class=" btn btn-primary">Ver proyectos</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+           
+        </section>
+
+        <section id="contacto">
+            <h2 class="text-center mb-4 text-primary">contacto</h2>
+            <div class="row justify-content-center">
+                <div class="col-mb-8">
+                    <p class="text-center lead">Puedes contactarme a traves de los siguientes medios:</p>
+                    <ul class="list-group list-group-flush text-center">
+                        <li class="list-group-item">Email:<a href="mailto: luisdavid070208@gamil.com"> luisdavid070208@gamil.com</a></li>
+                    </ul>
+                </div>
+                <div class="col-mb-8">
+                    <ul class="list-group list-group-flush text-center">
+                        <li class="list-group-item">telefono:<a href="tel: 928972230"> 928972238</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <P class="mb-0">&copy; 2025 mi portafolio wed. Todos los derechos reservados. estudiante y autor: DAVID PL</P>
+    </footer>
+        <script src="bootstrap.css"></script>
+
+        <script type="module">
+            import { proyectos } from './projects.js';
+            
+            
+            const proyectosContainer = document.getElementById('proyectos-container');
+            
+            function cargarProyectos() {
+                proyectosContainer.innerHTML = '';
+                proyectos.forEach(proyecto => {
+                    const proyectoCard = `
+                    <div class="col-md-6 col-lg-4 mb-4">
+                        <div class="card shadow-sm h-100">
+                            <img src="${proyecto.imagen}" alt="${proyecto.titulo}" class="card-img-top"/>
+                            <div class="card-body">
+                                <h5 class="card-title">${proyecto.titulo}</h5>
+                                <p class="card-text">${proyecto.descripcion}</p>
+                                <a href="project.html?id=${proyecto.id}" class="btn btn-primary">Ver Proyecto</a>
+                            </div>
+                        </div>
+                    </div>
+                    `;
+                    proyectosContainer.innerHTML += proyectoCard;
+                });
+
+    }
+
+
+
+
+    // Cargar los proyectos cuando el DOM esté listo
+    document.addEventListener('DOMContentLoaded', cargarProyectos);
+    //obtener el elemento del titulo principal por su id
+    const mainTitle = document.getElementById('main-title');
+    //Funcion para cambiar el color del titulo
+
+    function cambiarColor(){
+        mainTitle.style.color = "#30D214";
+    }
+
+
+
+    function cambiarTexto(){
+        mainTitle.textContent="¡Bienvenido a mi sitio web interactivo!";
+    }
+
+
+
+    const bodyElementos =document.getElementById('body');
+    function CambiarTema(){
+        
+        //El método 'toggle' añade la clase si no existe, o la elimina si ya existe
+         bodyElementos.classList.toggle('dark-mode');
+    }
+
+
+
+    // Hacer las funciones accesibles globalmente si se llaman desde HTML inline
+    window.cambiarColor = cambiarColor;
+    window.cambiarTexto = cambiarTexto;
+    window.CambiarTema = CambiarTema;
+</script>
+</body>
+</html>

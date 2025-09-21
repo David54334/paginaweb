@@ -1,0 +1,121 @@
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0px;
+    background-color: rgb(205, 219, 211);
+    line-height: 1.8;
+    color:black;
+}
+
+#main-header{
+    background-color: blue;
+    color:aliceblue;
+    text-align: center;
+    padding: 2.5rem 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+#main-header h1{
+    font-size: 2.5rem;
+    margin-bottom: 2.8rem;
+    font-weight: bold;
+}
+#main-header p{
+    font-size: 1.2rem;
+}
+#main-nav {
+    background-color: rgb(138, 145, 209);
+    padding: 0.8rem 0;
+    box-shadow: 0 px 4px rgb(0,0,0,0.1);
+}
+#main-nav ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-self: center;
+}
+.nav-link{
+    display:block;
+    color:#f5f3f1;
+    text-align: center;
+    padding:1rem 1.5rem ;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+.nav-link:hover{
+    background-color: rgba(124, 33, 21);
+    border-radius: 5px;
+
+}
+main{
+    padding: 30px;
+    max-width: 1100px;
+    margin: 20px auto;
+    background-color:azure;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.05);
+
+}
+.content-section{
+    margin-bottom: 40px;
+    padding: 20px;
+    border-bottom: 1px solid black;
+}
+.content-section:last-child{
+    border-bottom: none;
+}
+.content-section h2{
+    color:rgb(3, 3, 3);
+    border-bottom: 2px solid rgba(46, 49, 46);
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    font-size: 2.2rem;
+}  
+.profile-pic{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 30px;
+
+}
+.profile-pic img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid black;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+.profile-pic figcaption{
+    margin-top: 15px;
+    font-style: italic;
+    color: aqua;
+    font-size: 1.1rem;
+}
+.project-card{
+    border: 1px solid yellow;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.05);
+    background-color: aliceblue;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+.project-card :hover{
+    transform: translateY(-5px);
+}
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background-color: black;
+    color: #f5f3f1;
+    /*position: fixed;*/
+    bottom: 0;
+    width: 100%;
+
+}
+body{
+    background-image:url(imagenes/OIP.webp) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
